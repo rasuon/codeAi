@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="codeAi is a private, local AI coding agent that understands your project and helps you build faster.">
+    <title>codeAi — Your local AI coding agent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="site-nav" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="codeAi home">
+            <span class="brand-mark">cA</span>
+            <span>codeAi</span>
+        </a>
+        <div class="nav-links">
+            <a href="#features">Features</a>
+            <a href="#workflow">How it works</a>
+            <a href="#privacy">Privacy</a>
+            <a href="#platforms">Platforms</a>
+            <a href="#open-source">Open source</a>
+        </div>
+        <details class="mobile-menu">
+            <summary aria-label="Open navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </summary>
+            <div class="mobile-menu-links">
+                <a href="#features">Features</a>
+                <a href="#workflow">How it works</a>
+                <a href="#privacy">Privacy</a>
+                <a href="#platforms">Platforms</a>
+                <a href="#open-source">Open source</a>
+            </div>
+        </details>
+        <a class="nav-download" href="#download">Download</a>
+    </nav>
+
+    <main>
+        <section class="hero" id="top">
+            <div class="hero-copy">
+                <p class="eyebrow"><span></span> Your local AI coding companion</p>
+                <h1>Code faster.<br><em>Stay in flow.</em></h1>
+                <p class="hero-description">
+                    codeAi understands your project, writes and refactors code,
+                    and explains complex systems — all from your own computer.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#download">Download codeAi</a>
+                    <a class="button button-secondary" href="#features">Explore features</a>
+                </div>
+                <div class="hero-proof" aria-label="Product highlights">
+                    <span>Runs locally</span>
+                    <span>No cloud lock-in</span>
+                    <span>Open workflow</span>
+                </div>
+            </div>
+
+            <div class="product-preview" aria-label="codeAi product preview">
+                <div class="preview-topbar">
+                    <div class="window-dots"><i></i><i></i><i></i></div>
+                    <span>codeAi / project</span>
+                    <div class="status-dot">Local</div>
+                </div>
+                <div class="preview-body">
+                    <aside class="preview-sidebar">
+                        <span class="sidebar-title">PROJECT</span>
+                        <span class="file active">src</span>
+                        <span class="file">components</span>
+                        <span class="file">api</span>
+                        <span class="file">README.md</span>
+                    </aside>
+                    <div class="code-panel">
+                        <span class="code-label">src / agent.ts</span>
+                        <div class="code-line"><b>import</b> <span>{ codeAi }</span> <b>from</b> <i>'@codeai/core'</i></div>
+                        <div class="code-line"></div>
+                        <div class="code-line"><b>const</b> agent = <span>codeAi</span>.<em>create</em>({</div>
+                        <div class="code-line indent">mode: <i>'local'</i>,</div>
+                        <div class="code-line indent">context: <i>'project'</i>,</div>
+                        <div class="code-line indent">privacy: <i>'maximum'</i></div>
+                        <div class="code-line">})</div>
+                        <div class="code-line"></div>
+                        <div class="code-line"><b>await</b> agent.<em>build</em>()</div>
+                    </div>
+                    <aside class="ai-panel">
+                        <span class="ai-label">codeAi</span>
+                        <p>I've reviewed your project and found the best place to add this feature.</p>
+                        <div class="ai-task">
+                            <span>✓</span>
+                            <p>Updated 3 files<br><small>Ready to review</small></p>
+                        </div>
+                        <div class="prompt-box">Ask codeAi anything...</div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats" aria-label="codeAi statistics">
+            <div><strong>Local</strong><span>first workflow</span></div>
+            <div><strong>Deep</strong><span>project context</span></div>
+            <div><strong>Private</strong><span>by design</span></div>
+        </section>
+
+        <section class="section" id="features">
+            <div class="section-heading">
+                <p class="eyebrow"><span></span> Built for real development</p>
+                <h2>Everything you need to build,<br>nothing that gets in your way.</h2>
+                <p>codeAi works alongside your existing tools and gives you context-aware help without interrupting your flow.</p>
+            </div>
+
+            <div class="feature-grid">
+                <article class="feature-card feature-wide">
+                    <div class="feature-icon">⌘</div>
+                    <h3>Understands your whole project</h3>
+                    <p>codeAi maps your codebase so every answer uses the right files, patterns, and architecture.</p>
+                    <div class="context-map">
+                        <span>src</span><span>api</span><span>components</span><span>tests</span>
+                    </div>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">↗</div>
+                    <h3>Write and refactor faster</h3>
+                    <p>Generate features, clean up legacy code, and make focused changes across multiple files.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">◎</div>
+                    <h3>Explain any code</h3>
+                    <p>Turn unfamiliar files and complex logic into clear explanations, without leaving your workspace.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">⌁</div>
+                    <h3>Works with your stack</h3>
+                    <p>From React and Python to Rust and Go, codeAi adapts to the languages and tools you already use.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">✦</div>
+                    <h3>Focused by design</h3>
+                    <p>Ask in plain language, review proposed changes, and keep control of every line that gets added.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="workflow section" id="workflow">
+            <div class="section-heading">
+                <p class="eyebrow"><span></span> Simple workflow</p>
+                <h2>From question to working code<br>in three steps.</h2>
+            </div>
+            <div class="steps">
+                <article>
+                    <span class="step-number">01</span>
+                    <h3>Open your project</h3>
+                    <p>Point codeAi at your workspace. It reads the structure and builds a local understanding.</p>
+                </article>
+                <article>
+                    <span class="step-number">02</span>
+                    <h3>Describe the task</h3>
+                    <p>Ask for a feature, explain a bug, or request a refactor in natural language.</p>
+                </article>
+                <article>
+                    <span class="step-number">03</span>
+                    <h3>Review and ship</h3>
+                    <p>Inspect proposed changes, accept what works, and keep moving with full control.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="privacy section" id="privacy">
+            <div class="privacy-copy">
+                <p class="eyebrow"><span></span> Privacy at the core</p>
+                <h2>Your code stays yours.</h2>
+                <p>codeAi is designed around a local-first workflow. Keep your project context on your machine and choose how your workspace connects to AI models.</p>
+                <ul>
+                    <li><span>✓</span> Local project indexing</li>
+                    <li><span>✓</span> No telemetry by default</li>
+                    <li><span>✓</span> Clear control over model access</li>
+                </ul>
+            </div>
+            <div class="privacy-visual">
+                <div class="shield">cA</div>
+                <span>LOCAL-FIRST</span>
+                <strong>Private by design</strong>
+                <p>Your source code never needs to leave your computer.</p>
+            </div>
+        </section>
+
+        <section class="platforms section" id="platforms">
+            <div class="section-heading">
+                <p class="eyebrow"><span></span> Available everywhere</p>
+                <h2>Built for your desktop.<br>Ready for your workflow.</h2>
+                <p>Use codeAi on the operating system you already love. The same fast, local-first experience on every platform.</p>
+            </div>
+
+            <div class="platform-grid">
+                <article class="platform-card">
+                    <div class="platform-icon windows-icon" aria-hidden="true">
+                        <i></i><i></i><i></i><i></i>
+                    </div>
+                    <div>
+                        <span class="platform-status">Available now</span>
+                        <h3>Windows</h3>
+                        <p>Windows 10 or newer · x64</p>
+                    </div>
+                    <a href="https://github.com/rasuon/codeAI/releases" target="_blank" rel="noopener noreferrer">Download for Windows <span>↓</span></a>
+                </article>
+
+                <article class="platform-card">
+                    <div class="platform-icon apple-icon" aria-hidden="true">●</div>
+                    <div>
+                        <span class="platform-status">Available now</span>
+                        <h3>macOS</h3>
+                        <p>macOS 12 or newer · Apple Silicon</p>
+                    </div>
+                    <a href="../codeAi-0.1.0-arm64.dmg" download="codeAi-0.1.0-arm64.dmg">Download for macOS <span>↓</span></a>
+                </article>
+
+                <article class="platform-card">
+                    <div class="platform-icon linux-icon" aria-hidden="true">◇</div>
+                    <div>
+                        <span class="platform-status">Available now</span>
+                        <h3>Linux</h3>
+                        <p>Ubuntu 22.04+ · AppImage & deb</p>
+                    </div>
+                    <a href="https://github.com/rasuon/codeAI/releases" target="_blank" rel="noopener noreferrer">Download for Linux <span>↓</span></a>
+                </article>
+            </div>
+
+            <div class="platform-note">
+                <span>✓</span>
+                <p><strong>One account. Every platform.</strong> Your preferences and workflow stay consistent wherever you build.</p>
+            </div>
+        </section>
+
+        <section class="open-source section" id="open-source">
+            <div class="open-source-copy">
+                <p class="eyebrow"><span></span> Open by default</p>
+                <h2>Built in the open.<br>Improved by everyone.</h2>
+                <p>codeAi is open source. Explore the code, report issues, contribute improvements, or build your own version.</p>
+                <a class="button button-secondary github-button" href="https://github.com/rasuon/codeAI" target="_blank" rel="noopener noreferrer">
+                    <span class="github-mark" aria-hidden="true">GH</span>
+                    Visit codeAi on GitHub
+                    <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+            <div class="open-source-visual" aria-label="Open source project information">
+                <div class="repo-window">
+                    <div class="repo-topbar">
+                        <span><i></i><i></i><i></i></span>
+                        <small>github.com/rasuon/codeAI</small>
+                    </div>
+                    <div class="repo-content">
+                        <div class="repo-title">
+                            <span class="repo-icon">cA</span>
+                            <div><strong>codeAI</strong><small>Public repository</small></div>
+                        </div>
+                        <div class="repo-badges">
+                            <span>Open source</span>
+                            <span>Community driven</span>
+                        </div>
+                        <div class="repo-line"></div>
+                        <div class="repo-line short"></div>
+                        <div class="repo-action">View repository ↗</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="download-section" id="download">
+            <p class="eyebrow"><span></span> Start building</p>
+            <h2>Meet your new coding partner.</h2>
+            <p>Download codeAi and turn your local project into a faster, smarter workspace.</p>
+            <a class="button button-primary download-button" href="../codeAi-0.1.0-arm64.dmg" download="codeAi-0.1.0-arm64.dmg">
+                Download codeAi
+                <span>↓</span>
+            </a>
+            <small>macOS Apple Silicon · v0.1.0 · Lightweight · Local-first</small>
+        </section>
+    </main>
+
+    <footer>
+        <a class="brand" href="#top"><span class="brand-mark">cA</span><span>codeAi</span></a>
+        <p>Built for developers who want to stay in flow.</p>
+        <div class="footer-links">
+            <a href="https://github.com/rasuon/codeAI" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="#top">Back to top ↑</a>
+        </div>
+    </footer>
+</body>
+</html>
