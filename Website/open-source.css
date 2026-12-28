@@ -1,0 +1,211 @@
+.open-source {
+    display: grid;
+    grid-template-columns: 0.92fr 1.08fr;
+    gap: clamp(3rem, 8vw, 8rem);
+    align-items: center;
+}
+
+.open-source-copy > p:not(.eyebrow) {
+    max-width: 35rem;
+    color: var(--muted);
+    font-size: 1.05rem;
+    line-height: 1.75;
+}
+
+.github-button {
+    margin-top: 1.25rem;
+    padding-inline: 1.2rem;
+}
+
+.github-mark {
+    width: 1.65rem;
+    height: 1.65rem;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--text);
+    color: #241009;
+    font-size: 0.58rem;
+    font-weight: 900;
+}
+
+.open-source-visual {
+    min-width: 0;
+    perspective: 1200px;
+}
+
+.repo-window {
+    border: 1px solid rgba(253, 186, 116, 0.22);
+    border-radius: 1.15rem;
+    background: #1b0d08;
+    box-shadow: 0 2.5rem 7rem rgba(0, 0, 0, 0.42);
+    overflow: hidden;
+    transform: rotateY(-4deg) rotateX(2deg);
+    transition: transform 320ms ease, box-shadow 320ms ease;
+}
+
+.open-source-visual:hover .repo-window {
+    transform: rotateY(-1deg) rotateX(0) translateY(-5px);
+    box-shadow: 0 3.25rem 8rem rgba(0, 0, 0, 0.52);
+}
+
+.repo-topbar {
+    height: 3.2rem;
+    padding: 0 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(253, 186, 116, 0.12);
+    background: #26130d;
+}
+
+.repo-topbar > span {
+    display: flex;
+    gap: 0.35rem;
+}
+
+.repo-topbar i {
+    width: 0.48rem;
+    height: 0.48rem;
+    border-radius: 50%;
+    background: #6d432e;
+}
+
+.repo-topbar i:first-child {
+    background: var(--orange);
+}
+
+.repo-topbar small {
+    color: #9f735b;
+}
+
+.repo-content {
+    padding: 2.25rem;
+}
+
+.repo-title {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+}
+
+.repo-icon {
+    width: 3.2rem;
+    height: 3.2rem;
+    display: grid;
+    place-items: center;
+    border-radius: 0.85rem;
+    background: linear-gradient(135deg, var(--orange-light), var(--orange));
+    color: #321005;
+    font-size: 0.85rem;
+    font-weight: 900;
+}
+
+.repo-title div {
+    display: flex;
+    flex-direction: column;
+}
+
+.repo-title strong {
+    font-size: 1.15rem;
+}
+
+.repo-title small {
+    color: #9f735b;
+}
+
+.repo-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: 1.75rem;
+}
+
+.repo-badges span {
+    padding: 0.45rem 0.65rem;
+    border: 1px solid rgba(253, 186, 116, 0.14);
+    border-radius: 999px;
+    color: #d8bca7;
+    font-size: 0.68rem;
+}
+
+.repo-line {
+    height: 0.55rem;
+    margin-top: 1.75rem;
+    border-radius: 999px;
+    background: rgba(253, 186, 116, 0.11);
+}
+
+.repo-line.short {
+    width: 68%;
+    margin-top: 0.65rem;
+}
+
+.repo-action {
+    width: fit-content;
+    margin-top: 2.25rem;
+    padding: 0.75rem 1rem;
+    border-radius: 0.65rem;
+    background: rgba(249, 115, 22, 0.14);
+    color: var(--orange-light);
+    font-size: 0.78rem;
+    font-weight: 800;
+}
+
+.download-section {
+    width: min(1180px, calc(100% - 3rem));
+    margin: 0 auto 5rem;
+    padding: clamp(4rem, 8vw, 7.5rem) 2rem;
+    border: 1px solid rgba(253, 186, 116, 0.22);
+    border-radius: 1.5rem;
+    background:
+        radial-gradient(circle at 50% 100%, rgba(249, 115, 22, 0.27), transparent 32rem),
+        linear-gradient(135deg, #28110a, #190b07);
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 2.5rem 7rem rgba(0, 0, 0, 0.28);
+}
+
+.download-section::before {
+    content: "";
+    width: 26rem;
+    height: 26rem;
+    position: absolute;
+    left: 50%;
+    bottom: -24rem;
+    transform: translateX(-50%);
+    border-radius: 50%;
+    background: rgba(249, 115, 22, 0.22);
+    filter: blur(50px);
+}
+
+.download-section > * {
+    position: relative;
+}
+
+.download-section .eyebrow {
+    justify-content: center;
+}
+
+.download-section h2 {
+    max-width: 50rem;
+    margin: 0 auto 1.25rem;
+}
+
+.download-section > p:not(.eyebrow) {
+    max-width: 38rem;
+    margin: 0 auto 2.25rem;
+    color: var(--muted);
+    font-size: 1.1rem;
+}
+
+.download-button {
+    margin: 0 auto;
+}
+
+.download-section small {
+    display: block;
+    margin-top: 1.25rem;
+    color: #9f735b;
+}

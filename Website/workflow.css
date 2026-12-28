@@ -1,0 +1,130 @@
+.workflow {
+    width: 100%;
+    max-width: none;
+    padding-left: max(1.5rem, calc((100% - 1180px) / 2));
+    padding-right: max(1.5rem, calc((100% - 1180px) / 2));
+    background: #180b07;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: 1.25rem;
+    overflow: hidden;
+    box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.18);
+}
+
+.steps article {
+    padding: 2.5rem;
+    background: #1d0d08;
+    transition: background 220ms ease;
+}
+
+.steps article:hover {
+    background: #26120b;
+}
+
+.step-number {
+    display: block;
+    margin-bottom: 4.5rem;
+    color: var(--orange);
+    font-family: "Courier New", monospace;
+    font-size: 0.78rem;
+}
+
+.steps h3 {
+    margin-bottom: 0.75rem;
+    font-size: 1.35rem;
+}
+
+.steps p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.privacy {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(3rem, 8vw, 8rem);
+    align-items: center;
+}
+
+.privacy-copy > p:not(.eyebrow) {
+    max-width: 34rem;
+    color: var(--muted);
+    line-height: 1.75;
+}
+
+.privacy ul {
+    display: grid;
+    gap: 0.85rem;
+    margin: 2rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.privacy li {
+    color: #dec4b2;
+}
+
+.privacy li span {
+    display: inline-grid;
+    width: 1.45rem;
+    height: 1.45rem;
+    place-items: center;
+    margin-right: 0.55rem;
+    border-radius: 50%;
+    background: rgba(249, 115, 22, 0.13);
+    color: var(--orange-light);
+}
+
+.privacy-visual {
+    min-height: 28rem;
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    background:
+        radial-gradient(circle, rgba(249, 115, 22, 0.18), transparent 60%),
+        #1b0d08;
+    text-align: center;
+}
+
+.shield {
+    width: 5.5rem;
+    height: 6.2rem;
+    display: grid;
+    place-items: center;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(253, 186, 116, 0.35);
+    border-radius: 50% 50% 44% 44%;
+    background: linear-gradient(145deg, rgba(249, 115, 22, 0.28), rgba(234, 88, 12, 0.08));
+    color: var(--orange-light);
+    font-weight: 900;
+}
+
+.privacy-visual span {
+    color: var(--orange);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.15em;
+}
+
+.privacy-visual strong {
+    margin: 0.35rem 0 0.65rem;
+    font-size: 1.4rem;
+}
+
+.privacy-visual p {
+    max-width: 20rem;
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+

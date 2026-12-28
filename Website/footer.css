@@ -1,0 +1,30 @@
+footer {
+    width: min(1180px, calc(100% - 3rem));
+    margin: 0 auto;
+    padding: 2.25rem 0 3.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid var(--border);
+    color: #98705a;
+    font-size: 0.85rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer > a:last-child {
+    color: var(--orange-light);
+    text-decoration: none;
+}
+
+.footer-links {
+    display: flex;
+    gap: 1.25rem;
+}
+
+.footer-links a {
+    color: var(--orange-light);
+    text-decoration: none;
+}

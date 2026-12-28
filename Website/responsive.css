@@ -1,0 +1,240 @@
+@media (max-width: 900px) {
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 10rem;
+    }
+
+    .hero-copy {
+        max-width: 43rem;
+    }
+
+    .product-preview {
+        width: 100%;
+        transform: none;
+    }
+
+    .privacy {
+        grid-template-columns: 1fr;
+    }
+
+    .open-source {
+        grid-template-columns: 1fr;
+    }
+
+    .privacy-visual {
+        width: min(100%, 38rem);
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 680px) {
+    .site-nav {
+        width: calc(100% - 2rem);
+        top: 8px;
+        height: 58px;
+        padding: 0 0.5rem 0 0.75rem;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .mobile-menu {
+        display: block;
+        position: relative;
+        order: 2;
+    }
+
+    .mobile-menu summary {
+        width: 2.6rem;
+        height: 2.6rem;
+        display: grid;
+        place-content: center;
+        gap: 0.25rem;
+        border: 1px solid var(--border);
+        border-radius: 50%;
+        background: rgba(255, 247, 237, 0.04);
+        cursor: pointer;
+        list-style: none;
+    }
+
+    .mobile-menu summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .mobile-menu summary span {
+        width: 1rem;
+        height: 1px;
+        background: var(--orange-light);
+        transition: transform 180ms ease, opacity 180ms ease;
+    }
+
+    .mobile-menu[open] summary span:first-child {
+        transform: translateY(0.31rem) rotate(45deg);
+    }
+
+    .mobile-menu[open] summary span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .mobile-menu[open] summary span:last-child {
+        transform: translateY(-0.31rem) rotate(-45deg);
+    }
+
+    .mobile-menu-links {
+        width: min(15rem, calc(100vw - 2rem));
+        padding: 0.75rem;
+        display: grid;
+        gap: 0.25rem;
+        position: absolute;
+        top: calc(100% + 0.85rem);
+        right: -4.6rem;
+        border: 1px solid rgba(253, 186, 116, 0.22);
+        border-radius: 1rem;
+        background: rgba(18, 9, 4, 0.98);
+        box-shadow: 0 1.25rem 3.5rem rgba(0, 0, 0, 0.42);
+    }
+
+    .mobile-menu-links a {
+        padding: 0.75rem 0.85rem;
+        border-radius: 0.65rem;
+        color: var(--muted);
+        font-size: 0.9rem;
+        text-decoration: none;
+    }
+
+    .mobile-menu-links a:hover,
+    .mobile-menu-links a:focus-visible {
+        background: rgba(249, 115, 22, 0.1);
+        color: var(--text);
+    }
+
+    .nav-download {
+        order: 3;
+    }
+
+    .hero {
+        padding: 8.5rem 1.25rem 4rem;
+    }
+
+    .nav-download {
+        padding: 0.55rem 0.85rem;
+    }
+
+    h1 {
+        font-size: clamp(3.6rem, 18vw, 5.5rem);
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .hero-actions .button {
+        width: 100%;
+    }
+
+    .preview-body {
+        grid-template-columns: 1fr;
+    }
+
+    .preview-sidebar,
+    .ai-panel {
+        display: none;
+    }
+
+    .code-panel {
+        min-height: 23rem;
+    }
+
+    .stats,
+    .section,
+    .download-section,
+    footer {
+        width: calc(100% - 2rem);
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .stats div {
+        border-right: 0;
+    }
+
+    .section {
+        padding: 5.5rem 0;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .platform-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .platform-card {
+        min-height: 19rem;
+    }
+
+    .feature-wide {
+        grid-column: auto;
+    }
+
+    .context-map {
+        flex-wrap: wrap;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+    .step-number {
+        margin-bottom: 2.25rem;
+    }
+
+    .privacy-visual {
+        min-height: 23rem;
+        padding: 2rem;
+    }
+
+    .repo-window {
+        transform: none;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 1.25rem;
+        text-align: center;
+    }
+
+    .footer-links {
+        justify-content: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .code-line,
+    .section-heading,
+    .feature-card,
+    .steps article,
+    .privacy-copy,
+    .privacy-visual,
+    .download-section {
+        opacity: 1;
+        animation: none !important;
+    }
+}
