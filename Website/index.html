@@ -210,7 +210,7 @@
                         <h3>Windows</h3>
                         <p>Windows 10 or newer · x64</p>
                     </div>
-                    <a href="https://github.com/rasuon/codeAI/releases" target="_blank" rel="noopener noreferrer">Download for Windows <span>↓</span></a>
+                    <a href="https://github.com/rasuon/codeAI/releases/latest" data-download-os="windows">Download for Windows <span>↓</span></a>
                 </article>
 
                 <article class="platform-card">
@@ -220,7 +220,7 @@
                         <h3>macOS</h3>
                         <p>macOS 12 or newer · Apple Silicon</p>
                     </div>
-                    <a href="../codeAi-0.1.0-arm64.dmg" download="codeAi-0.1.0-arm64.dmg">Download for macOS <span>↓</span></a>
+                    <a href="https://github.com/rasuon/codeAI/releases/latest" data-download-os="macos">Download for macOS <span>↓</span></a>
                 </article>
 
                 <article class="platform-card">
@@ -230,7 +230,7 @@
                         <h3>Linux</h3>
                         <p>Ubuntu 22.04+ · AppImage & deb</p>
                     </div>
-                    <a href="https://github.com/rasuon/codeAI/releases" target="_blank" rel="noopener noreferrer">Download for Linux <span>↓</span></a>
+                    <a href="https://github.com/rasuon/codeAI/releases/latest" data-download-os="linux">Download for Linux <span>↓</span></a>
                 </article>
             </div>
 
@@ -278,11 +278,11 @@
             <p class="eyebrow"><span></span> Start building</p>
             <h2>Meet your new coding partner.</h2>
             <p>Download codeAi and turn your local project into a faster, smarter workspace.</p>
-            <a class="button button-primary download-button" href="../codeAi-0.1.0-arm64.dmg" download="codeAi-0.1.0-arm64.dmg">
+            <a class="button button-primary download-button" href="https://github.com/rasuon/codeAI/releases/latest" data-download-os="auto">
                 Download codeAi
                 <span>↓</span>
             </a>
-            <small>macOS Apple Silicon · v0.1.0 · Lightweight · Local-first</small>
+            <small id="download-status" aria-live="polite">Detecting your system…</small>
         </section>
     </main>
 
@@ -294,5 +294,6 @@
             <a href="#top">Back to top ↑</a>
         </div>
     </footer>
+    <script src="download.js" defer></script>
 </body>
 </html>
